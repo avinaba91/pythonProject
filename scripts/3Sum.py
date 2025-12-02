@@ -12,7 +12,6 @@ class Solution:
 
             while l < r:
                 currSum = nums[i] + nums[l] + nums[r]
-
                 if abs(currSum - target) < minDiff:
                     minDiff = abs(currSum - target)
                     res = currSum
