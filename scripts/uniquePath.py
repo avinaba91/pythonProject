@@ -12,3 +12,5 @@ class UniquePath:
         return base_row[0]
 
 print(UniquePath().possiblePaths(3,7))
+
+
