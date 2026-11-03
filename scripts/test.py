@@ -1,3 +1,5 @@
+from collections import Counter
+
 # cost = [1,2,3,4, 5, 6]
 # for i in range(len(cost)-1,-1, -1):
 #     print(cost[i])
@@ -27,3 +29,12 @@ with open("/Users/a-avinaba91/git/pythonProject/scripts/mru.py", 'r') as f:
 with open("a.txt", 'w') as f:
     f.write("hello")
     f.close()
+
+arr = [1,2,2,3,5,6,8,2,2]
+
+count = Counter(arr)
+
+print(count)
+
+
+print(sorted(list(set(arr))))
